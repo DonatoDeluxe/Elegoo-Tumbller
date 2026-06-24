@@ -43,7 +43,6 @@ void Motor::Back(int speed)
   analogWrite(PWMB_RIGHT, speed);
 }
 
-
 void Motor::Left(int speed)
 {
   digitalWrite(AIN1, 1);
